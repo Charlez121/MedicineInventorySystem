@@ -1,0 +1,5 @@
+# Build output, saved data and exported reports (made when the program runs)
+/out/
+/data/
+/reports/
+.idea/workspace.xml

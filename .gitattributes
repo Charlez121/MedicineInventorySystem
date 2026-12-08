@@ -1,0 +1,4 @@
+# Keep Windows line endings in the .bat files so they run when double-clicked,
+# even when the project is downloaded as a ZIP from GitHub.
+* text=auto
+*.bat text eol=crlf
